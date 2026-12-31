@@ -25,7 +25,7 @@ python love_calculator.py
 ```text
 enter your name: Tom
 enter your partner name: Jerry
-your love score is: 33
+your love score is: 42
 ```
 
 ## 👩‍💻 Author
